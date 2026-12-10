@@ -68,7 +68,7 @@ export default function ContactBlock({ withHeading = true }) {
             0851-7113-3022
           </a>
           <a
-            href="mailto:[EMAIL KONTAK]"
+            href="mailto:connect@invictara.id"
             style={{
               display: "flex",
               alignItems: "center",
@@ -90,7 +90,7 @@ export default function ContactBlock({ withHeading = true }) {
               <rect x="2" y="4" width="20" height="16" rx="2" />
               <path d="M2 6l10 7 10-7" />
             </svg>
-            [EMAIL KONTAK]
+            connect@invictara.id
           </a>
           <div
             style={{
