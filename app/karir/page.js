@@ -73,7 +73,7 @@ export default function KarirPage() {
           Tertarik? Kirim pesan &ldquo;INTERVIEW&rdquo; ke WhatsApp kami, dan tim rekrutmen akan segera
           menghubungimu.
         </p>
-        <a href="https://wa.me/[NOMOR WHATSAPP REKRUTMEN]" className="btn-cta btn-cta-lg">
+        <a href="https://wa.me/6285171133022" className="btn-cta btn-cta-lg">
           Chat via WhatsApp
         </a>
       </section>
