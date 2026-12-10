@@ -52,7 +52,7 @@ export default function ContactBlock({ withHeading = true }) {
         </p>
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
           <a
-            href="https://wa.me/[NOMOR WHATSAPP KONTAK]"
+            href="https://wa.me/6285171133022"
             style={{
               display: "flex",
               alignItems: "center",
@@ -65,7 +65,7 @@ export default function ContactBlock({ withHeading = true }) {
             <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true">
               <path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1120.2 12 8.2 8.2 0 0112 20.2z" />
             </svg>
-            [NOMOR WHATSAPP KONTAK]
+            0851-7113-3022
           </a>
           <a
             href="mailto:[EMAIL KONTAK]"
@@ -113,7 +113,7 @@ export default function ContactBlock({ withHeading = true }) {
               <path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            [ALAMAT STUDIO INVICTARA], Surabaya
+            Jl. Aries No. 17, Ploso, Kec. Tambaksari, Surabaya, Jawa Timur 60133
           </div>
         </div>
       </div>

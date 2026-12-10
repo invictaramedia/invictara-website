@@ -3,20 +3,6 @@ export default function Footer() {
     <footer className="site-footer">
       <div style={{ display: "flex", alignItems: "center", gap: 18, flexWrap: "wrap" }}>
         <span>© 2026 Invictara. All rights reserved.</span>
-        <a
-          className="staff-link"
-          href="https://os.invictara.id"
-          target="_blank"
-          rel="noopener"
-          style={{
-            color: "#6A6A67",
-            fontSize: 12,
-            borderLeft: "1px solid rgba(245,245,244,0.12)",
-            paddingLeft: 18,
-          }}
-        >
-          Login OS (Staff)
-        </a>
       </div>
       <div style={{ display: "flex", gap: 24, flexWrap: "wrap" }}>
         <a

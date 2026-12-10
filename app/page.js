@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import ContactBlock from "@/components/ContactBlock";
 
 export const metadata = {
@@ -71,6 +72,12 @@ export default function HomePage() {
           }}
         >
           WE ARE THE BEST
+        </div>
+        <div
+          className="ivx-intro"
+          style={{ position: "relative", marginBottom: 20, animationDelay: "0.1s" }}
+        >
+          <Image src="/images/logo-icon.png" alt="" width={64} height={43} priority />
         </div>
         <h1
           className="ivx-intro"
